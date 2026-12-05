@@ -1,11 +1,32 @@
 {
- "checkedAt": "2026-12-05T07:46:06Z",
+ "checkedAt": "2026-12-05T16:50:55Z",
  "items": [
   {
-   "title": "Mayor Luke Campbell quits Reform UK",
-   "url": "https://www.bbc.co.uk/news/articles/ck987q5vj585o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-05T05:10:55Z",
+   "title": "Girl dies after incident on small boat trying to cross Channel",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/04/girl-dies-small-boat-channel",
+   "source": "The Guardian",
+   "published": "2026-12-05T16:49:57Z",
+   "breaking": true
+  },
+  {
+   "title": "CPS refused to prosecute migrant rapist because disabled victim 'didn't fight back'",
+   "url": "https://www.gbnews.com/news/migrant-crisis-rapist-not-prosecuted-victim-fight-back",
+   "source": "GB News",
+   "published": "2026-12-05T15:57:12Z",
+   "breaking": true
+  },
+  {
+   "title": "Loose Women panelist \u2018devastated\u2019 as daughter, 27, dies in tragic circumstances",
+   "url": "https://www.gbnews.com/celebrity/beau-jessup-loose-women-panelist-daughter-dies",
+   "source": "GB News",
+   "published": "2026-12-05T14:41:44Z",
+   "breaking": true
+  },
+  {
+   "title": "Mother of man mauled to death by zoo tiger hits out at those sharing footage of his final moments",
+   "url": "https://www.gbnews.com/news/mother-man-mauled-death-yorkshire-zoo-tiger-footage",
+   "source": "GB News",
+   "published": "2026-12-05T14:19:48Z",
    "breaking": true
   }
  ],
