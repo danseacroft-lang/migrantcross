@@ -1,41 +1,48 @@
 {
- "checkedAt": "2026-12-09T07:58:02Z",
+ "checkedAt": "2026-12-09T23:19:45Z",
  "items": [
   {
-   "title": "JCB boss called before MPs over claims its diggers are being sold to Russia",
+   "title": "Named midwife for every woman in maternity overhaul",
+   "url": "https://www.bbc.co.uk/news/articles/cmx201vnwxdpo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-09T22:30:33Z",
+   "breaking": true
+  },
+  {
+   "title": "Authorities warn adding BBC levy to council tax could see non-payment rise",
+   "url": "https://www.bbc.co.uk/news/articles/cwlympel47pjo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-09T22:27:25Z",
+   "breaking": true
+  },
+  {
+   "title": "Ex-DUP leader Jeffrey Donaldson attacked in prison, paedophile's lawyer says",
+   "url": "https://www.gbnews.com/news/jeffrey-donaldson-attacked-in-prison-ex-dup-leader",
+   "source": "GB News",
+   "published": "2026-12-09T21:29:38Z",
+   "breaking": true
+  },
+  {
+   "title": "Fifteen universities in England face closure within a year as spending watchdog issues warning",
+   "url": "https://www.gbnews.com/news/universities-england-face-closure-spending-watchdog-issues-warning",
+   "source": "GB News",
+   "published": "2026-12-09T20:45:24Z",
+   "breaking": true
+  },
+  {
+   "title": "UK government drops JCB from event after claims it sold diggers to Russia",
    "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
-   "published": "2026-12-09T07:34:38Z",
-   "breaking": true
-  },
-  {
-   "title": "Conservatives to Hold Symbolic Vote on Licence Fee Plans",
-   "url": "https://www.bbc.co.uk/iplayer/episode/l00596xw?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-09T06:11:59Z",
-   "breaking": true
-  },
-  {
-   "title": "Security Minister issues Call to Action at a moment of \u201cnational reckoning\u201d on cyber security, as government launches National Cyber Action Plan",
-   "url": "https://www.gov.uk/government/news/security-minister-issues-call-to-action-at-a-moment-of-national-reckoning-on-cyber-security-as-government-launches-national-cyber-action-plan",
-   "source": "GOV.UK",
-   "published": "2026-12-09T06:00:08Z",
-   "breaking": true
-  },
-  {
-   "title": "Exposed: How secret courts are used to target women and pensioners over BBC licence fee",
-   "url": "https://www.gbnews.com/news/bbc-licence-fee-single-justice-procedure-women-pensioners-prosecuted",
-   "source": "GB News",
-   "published": "2026-12-09T06:00:02Z",
-   "breaking": true
-  },
-  {
-   "title": "The Papers: 'BBC poll tax' and 'Dame Helen's pride'",
-   "url": "https://www.bbc.co.uk/news/articles/ck62p6g48ql1o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-09T05:22:56Z",
+   "published": "2026-12-09T20:30:14Z",
    "breaking": true
   }
  ],
- "reported": null
+ "reported": {
+  "date": "2026-12-09",
+  "title": "Two Sierra Leone nationals charged after 11-year-old Turkish girl dies following Channel small boat crossing",
+  "url": "https://www.gbnews.com/news/migrant-crisis-two-sierra-leone-nationals-charged",
+  "source": "GB News",
+  "published": "2026-12-09T11:51:14Z",
+  "ground": false
+ }
 }
