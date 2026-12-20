@@ -1,11 +1,25 @@
 {
- "checkedAt": "2026-12-19T21:54:21Z",
+ "checkedAt": "2026-12-20T00:30:58Z",
  "items": [
   {
-   "title": "Labour\u2019s Chagos deal faces fresh threat as another country lays claim to archipelago",
-   "url": "https://www.gbnews.com/news/labour-chagos-deal-fresh-threat-latest-claim-archipelago",
+   "title": "Protesters clash with Tel Aviv police as Benjamin Netanyahu calls for toppling of new Israeli government",
+   "url": "https://www.gbnews.com/news/world/tel-aviv-protesters-clash-police-benjamin-netanyahu-israeli-government",
    "source": "GB News",
-   "published": "2026-12-19T19:15:38Z",
+   "published": "2026-12-19T23:29:41Z",
+   "breaking": true
+  },
+  {
+   "title": "Labour war brewing as Shabana Mahmood clashes with No 10 over protest crackdown",
+   "url": "https://www.gbnews.com/politics/labour-war-brewing-shabana-mahmood-clash-no-10-protest-crackdown",
+   "source": "GB News",
+   "published": "2026-12-19T22:46:52Z",
+   "breaking": true
+  },
+  {
+   "title": "Britain\u2019s war on plastic risks \u2018devastating\u2019 world\u2019s forests, damning report warns",
+   "url": "https://www.gbnews.com/news/britain-war-plastic-risks-devastating-worlds-forest",
+   "source": "GB News",
+   "published": "2026-12-19T22:00:01Z",
    "breaking": true
   }
  ],
