@@ -2,7 +2,7 @@
  "ytdBase": 0,
  "ytdBaseDate": "2026-01-00",
  "prevYearSamePoint": 41472,
- "checkedAt": "2026-12-23T17:40:17Z",
+ "checkedAt": "2026-12-24T17:29:24Z",
  "source": "https://www.gov.uk/government/publications/migrants-detected-crossing-the-english-channel-in-small-boats",
  "days": [
 {"date":"2018-01-01","migrants":0,"boats":0,"uncontrolled":null},
@@ -3282,6 +3282,7 @@
 {"date":"2026-12-19","migrants":0,"boats":0,"uncontrolled":0},
 {"date":"2026-12-20","migrants":0,"boats":0,"uncontrolled":0},
 {"date":"2026-12-21","migrants":0,"boats":0,"uncontrolled":0},
-{"date":"2026-12-22","migrants":0,"boats":0,"uncontrolled":0}
+{"date":"2026-12-22","migrants":0,"boats":0,"uncontrolled":0},
+{"date":"2026-12-23","migrants":0,"boats":0,"uncontrolled":0}
 ]
 }
