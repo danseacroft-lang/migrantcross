@@ -1,11 +1,32 @@
 {
- "checkedAt": "2026-12-31T18:56:47Z",
+ "checkedAt": "2027-01-01T00:07:53Z",
  "items": [
   {
-   "title": "Colin Holmes obituary",
-   "url": "https://www.theguardian.com/news/2026/dec/31/colin-holmes-obituary",
-   "source": "The Guardian",
-   "published": "2026-12-31T17:27:23Z",
+   "title": "Lifelong smoking ban for under-18s starts in UK",
+   "url": "https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2027-01-01T00:03:29Z",
+   "breaking": true
+  },
+  {
+   "title": "Quarter of Britons 'using savings or loans to pay energy bills' ahead of energy price cap rise",
+   "url": "https://www.gbnews.com/money/energy-bills-quarter-britons-using-savings-loans-pay-energy",
+   "source": "GB News",
+   "published": "2027-01-01T00:01:04Z",
+   "breaking": true
+  },
+  {
+   "title": "Conservationists hail wildcats breeding in English countryside for first time since 19th century",
+   "url": "https://www.gbnews.com/news/wildcats-conservationists-hail-feline-breeding",
+   "source": "GB News",
+   "published": "2026-12-31T23:31:58Z",
+   "breaking": true
+  },
+  {
+   "title": "Tui Airways ATTACKED by cyberhackers as 30 millions customers sent urgent warning",
+   "url": "https://www.gbnews.com/news/tui-airways-attacked-cyberhackers-passports",
+   "source": "GB News",
+   "published": "2026-12-31T21:27:15Z",
    "breaking": true
   }
  ],
